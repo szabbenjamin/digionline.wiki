@@ -5,7 +5,9 @@ _A leírásért nagy köszönet Késő Róbertnek!_
 (megpróbálja kinyírni, dob egy üzenetet, hogy tudjam vette a lapot, majd elindítja)
 
 `taskkill /f /im node.exe`
+
 `mshta "javascript:var sh=new ActiveXObject( 'WScript.Shell' ); sh.Popup( 'npm start', 1, 'DIGI Online', 64 );close()"`
+
 `npm start`
 
 ### rejt.vbs 
