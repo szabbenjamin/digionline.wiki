@@ -1,4 +1,4 @@
-_Ez a fícsör a v1.0.12 és felette érhető el._
+_Ez a fícsör a v1.0.12+ verzión érhető el._
 
 Természetesen nem szükséges a digionline rendszerhez használt jelszavadat plaintext, azaz nyers, titkosítatlan formában megadni.
 
