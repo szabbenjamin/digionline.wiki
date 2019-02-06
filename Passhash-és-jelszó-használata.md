@@ -1,3 +1,5 @@
+_Ez a fícsör a v1.0.12 és felette érhető el._
+
 Természetesen nem szükséges a digionline rendszerhez használt jelszavadat plaintext, azaz nyers, titkosítatlan formában megadni.
 
 A digi rendszere md5-öt használ, így a config fájlba md5-tel való titkosított jelszó mentésére is lehetőséged van. A megadás formátumát a config.sample.js-ben találod.
