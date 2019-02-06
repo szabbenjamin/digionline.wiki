@@ -5,7 +5,7 @@ Természetesen nem szükséges a digionline rendszerhez használt jelszavadat pl
 A digi rendszere md5-öt használ, így a config fájlba md5-tel való titkosított jelszó mentésére is lehetőséged van. A megadás formátumát a config.sample.js-ben találod.
 
 **FYI**
-* Csak jelszót vagy csak hash-t adj meg. Ha mindkettőt megadod nem az ellentmondásos és értelmetlen, a program indításkor erre figyelmeztetni is fog és hibát jelezve kilép.
+* Csak jelszót vagy csak hash-t adj meg. Ha mindkettőt megadod az ellentmondásos és értelmetlen, a program indításkor erre figyelmeztetni is fog és hibát jelezve kilép.
 * Ha jelszót tárolsz a config fájlban számolj azzal, hogy email címmel együtt nagyszerű zsákmány ez hackerek számára.
 * Az eljárás, amit a digi használ (md5) már egyáltalán nem biztonságos. Olyan jelszót használj a digionline servlethez ami "nem fáj" ha mégis korrumpálódik.
 * Ha nem tudod hogy kell a jelszavad md5-tel titkosítani keress rá google-n. Ha nem megy itthagyok egy linket: https://www.md5hashgenerator.com/
