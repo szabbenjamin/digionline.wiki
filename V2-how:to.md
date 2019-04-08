@@ -6,6 +6,8 @@ A - jelenleg még master ágban lévő - v1.0.12 verzió hivatalosan kifutott, m
 Tisztelettel megkérlek, hogy ne email-ben, ne facebook messengeren keress meg azzal ha a program nem működik vagy nem tudod telepíteni! Ajánlom figyelmedbe Telegram csatornánkat ahol a közösség chat alapon segítséget tud nyújtani a telepítésben ha kezdő vagy, illetve ha hibás működést találtál nyugodtan vegyél fel issue-t itt github-on vagy ha tudod hogyan oldható meg a probléma küldj be nyugodtan pull request-et.
 
 Ha pedig támogatni szeretnéd a projektet meghívhatsz egy söröcskére itt: https://paypal.me/dicsportal
+
 Telegram csoportunkhoz pedig itt csatlakozhatsz: https://t.me/szabbenjamin_digionline
+
 
 Minden támogatást, hozzászólást, építő jellegű kritikát örömmel fogadok!
