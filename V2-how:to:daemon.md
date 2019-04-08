@@ -60,3 +60,6 @@ CTRL+X, CTRL+Y, ENTER
 `systemctl start digionline`
 
 `systemctl enable digionline`
+
+Kérdés, észrevétel itt Github-on vagy Telegram csoportunkban: https://t.me/szabbenjamin_digionline
+
