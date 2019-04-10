@@ -22,7 +22,7 @@ Ha nincs curl telepítsd:
 Aztán:
 
 
-`git clone --branch testing_v2 https://github.com/szabbenjamin/digionline`
+`git clone https://github.com/szabbenjamin/digionline`
 
 `cd digionline`
 
