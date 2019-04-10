@@ -55,6 +55,6 @@ vagy
 
 Az első csak lefordítja a kódot, a második pedig fordít és futtat. 
 
-Ha a háttérben folyamatosan szeretnéd futtatni olvasd el a **V2 how:to:daemon** wiki cikket!
+Ha a háttérben folyamatosan szeretnéd futtatni olvasd el a [**V2 how:to:daemon**](https://github.com/szabbenjamin/digionline/wiki/V2-how:to:daemon) wiki cikket!
 
 Kérdés, észrevétel itt Github-on vagy Telegram csoportunkban: _https://t.me/szabbenjamin_digionline_
