@@ -8,7 +8,7 @@ Lépj rendszergazda módba:
 
 `curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -`
 
-`apt-get install -y nodejs git`
+`apt-get install -y nodejs git ffmpeg`
 
 `apt-get install -y npm`
 
