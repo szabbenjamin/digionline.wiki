@@ -5,6 +5,17 @@ Funkciókban lényeges újdonságokat nem hoz ez a verzió, csupán a digi rends
 A - jelenleg még master ágban lévő - v1.0.12 verzió hivatalosan kifutott, már tovább nem támogatott programverzió. Az új fejlesztés jelenleg tesztelői ágban fut, az átálláshoz a program újratelepítése lesz szükséges. Mivel visszafelé nem kompatibilis, a kódbázis szinte teljes mértékben eltér így kapott a program új fő verziószámot.
 
 
+**FONTOS**
+
+A program typescript-ben íródott. Ne módosítsd a js fájlokat, ezek már lefordított fájlok, egy update egyből felülírja ezeket a módosításokat.
+
+Ha **módosítottad a config.ts fájlt** (például felhasználónév/jelszó csere történik) az alábbi instrukciókat kövesd:
+
+`systemctl stop digionline`
+
+`npm test`
+
+Ekkor a program újrafordul és a konzolon látod, hogy fut-e vagy sem. Ha nem dobott hibát lépj ki CTRL^C-vel, majd indítsd újra a gépet vagy a digionline appot!
 
 Tisztelettel megkérlek, hogy ne email-ben, ne facebook messengeren keress meg azzal ha a program nem működik vagy nem tudod telepíteni! Ajánlom figyelmedbe Telegram csatornánkat ahol a közösség chat alapon segítséget tud nyújtani a telepítésben ha kezdő vagy, illetve ha hibás működést találtál nyugodtan vegyél fel issue-t itt github-on vagy ha tudod hogyan oldható meg a probléma küldj be nyugodtan pull request-et.
 
