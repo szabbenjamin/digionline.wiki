@@ -48,7 +48,11 @@ Ez után "screen módban" fut az app, CTRL^C-vel leállítható. Ha szeretnéd, 
 
 `npm start" > digionline.sh`
 
+``
+
 `chmod +x digionline.sh`
+
+``
 
 `echo "[Unit]`
 
