@@ -48,11 +48,11 @@ Ez után "screen módban" fut az app, CTRL^C-vel leállítható. Ha szeretnéd, 
 
 `npm start" > digionline.sh`
 
-``
+` `
 
 `chmod +x digionline.sh`
 
-``
+` `
 
 `echo "[Unit]`
 
@@ -78,7 +78,7 @@ Ez után "screen módban" fut az app, CTRL^C-vel leállítható. Ha szeretnéd, 
 
 `WantedBy=multi-user.target" > digionline.service`
 
-``
+` `
 
 `cp digionline.service /etc/systemd/system`
 
